@@ -1,0 +1,6 @@
+node_modules/
+QBAN_Output/
+*.zip
+*.xlsx
+*.xls
+.env
